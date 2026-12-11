@@ -216,6 +216,8 @@ export type BaseMapLayer = {
   maxNativeZoom?: number
   errorTileUrl?: string
   minZoomWarning?: number | null
+  attribution?: string
+  dataAttribution?: string
 }
 
 export type BaseMapLayers = BaseMapLayer[]
