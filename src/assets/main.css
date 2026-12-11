@@ -185,3 +185,53 @@
   line-height: 1;
   pointer-events: none;
 }
+
+.leaflet-control-attribution.mapa-data-attribution-host {
+  position: relative;
+}
+
+.mapa-data-attribution__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin: 0 0 0 6px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: 700 10px/1 Arial, sans-serif;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.mapa-data-attribution__panel {
+  position: absolute;
+  right: 12px;
+  bottom: calc(100% + 6px);
+  width: max-content;
+  max-width: 280px;
+  padding: 10px 12px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+  font-size: 12px;
+  line-height: 1.4;
+  color: #333;
+  text-align: left;
+}
+
+.mapa-data-attribution__panel[hidden] {
+  display: none;
+}
+
+.mapa-data-attribution__title {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.mapa-data-attribution__body {
+  margin: 0;
+}
