@@ -217,7 +217,9 @@ const props = {
         maxZoom: 17,
         maxNativeZoom: 18,
         errorTileUrl: 'https://...',
-        minZoomWarning: 3
+        minZoomWarning: 3,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        dataAttribution: '&copy; OpenStreetMap contributors'
       }
     ],
     customLayers: [

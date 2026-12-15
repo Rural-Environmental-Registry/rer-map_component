@@ -19,6 +19,8 @@
 | maxNativeZoom  | number  | Maior nível de zoom nativo dos tiles (evita upscaling acima desse nível).                                                                               |
 | errorTileUrl   | string  | URL de tile a ser exibido quando ocorrer erro no carregamento de um tile.                                                                               |
 | minZoomWarning | number  | Valor de zoom mínimo recomendado. Quando definido, pode ser usado pela aplicação para exibir um aviso caso o mapa esteja com zoom menor que esse valor. |
+| attribution    | string  | HTML opcional de crédito da camada, exibido no controle do Leaflet. Aceita link (`<a href="...">`). Se omitido, o mapa continua só com o prefixo do Leaflet. |
+| dataAttribution | string | HTML opcional da lista de fontes. Quando a camada está ativa, o mapa mostra um botão de informação com esse texto. Se omitido, o botão não aparece. |
 
 ## CustomLayer
 
